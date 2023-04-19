@@ -1,0 +1,1 @@
+Que aunque es una gomita puede hacer que tu manera de ver el día pueda cambiar, esta puede cambiar tu estado de animo etc.
