@@ -1,0 +1,1 @@
+Esté parte de la necesidad de obtener capital para nuestra graduación 
