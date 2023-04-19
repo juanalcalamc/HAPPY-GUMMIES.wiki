@@ -1,1 +1,1 @@
-Que se venda bastante y se haga conocer a nivel nacional e internacional 
+Que se venda bastante y se haga conocer a nivel nacional e internacional y como objetivo principal que los niños coman gomitas mas naturales.
