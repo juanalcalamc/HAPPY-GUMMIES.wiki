@@ -1,0 +1,1 @@
+esta es para conseguir plata/dinero para contribuir al gasto de fin de años
