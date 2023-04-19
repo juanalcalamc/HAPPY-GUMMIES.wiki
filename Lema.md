@@ -1,1 +1,4 @@
-Nuestro lema es Si no quieres mirar los precios cuando compres no debes mirar la hora cuando trabajes 
+Nuestro lema es "Emprende tu camino, crea tu destino"
+
+
+
