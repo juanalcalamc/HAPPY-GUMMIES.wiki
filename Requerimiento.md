@@ -1,4 +1,5 @@
 1. Recursos financieros: Es necesario contar con el capital inicial para la adquisición de materias primas, equipos, marketing y otros gastos relacionados con el emprendimiento.
+RF001 Permitir almacenar la información de los costos 
 
 1. Infraestructura y equipos: Se requiere contar con un espacio adecuado para la producción de las gomitas, así como con los equipos necesarios, como máquinas de mezclado, moldes, máquinas de envasado, entre otros.
 
