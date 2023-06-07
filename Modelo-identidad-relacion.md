@@ -1,1 +1,1 @@
-![bd](https://github.com/juanalcalamc/HAPPY-GUMMIES/blob/main/imagen_2023-05-17_103933392.png)
+![bd](https://github.com/juanalcalamc/HAPPY-GUMMIES/blob/main/Captura%20de%20pantalla%202023-06-07%20082128.png)
