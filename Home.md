@@ -2,7 +2,11 @@
  
 
 Juan Alcalá Martínez
+
 Isaura Pérez Herazo
+
 Jhorlandis Hoyos Blancos 
+
 Maria Fernanda Puerta Cuadros 
+
 Samuel Guillot
