@@ -1,4 +1,4 @@
-Nuestro lema es "Emprende tu camino, crea tu destino"
+Nuestro lema es "¡Deliciosas gomitas, un bocado de dulce alegría!"
 
 
 
