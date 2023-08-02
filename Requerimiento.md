@@ -27,7 +27,7 @@
 1. Innovación y desarrollo de nuevos productos.
 
 1. Evaluación y seguimiento: Se debe establecer un sistema de evaluación y seguimiento periódico para medir el desempeño
-1. ***
+ 
 1. Requerimientos funcionales para un emprendimiento de gomitas:
 
 1. Registro y gestión de clientes.
