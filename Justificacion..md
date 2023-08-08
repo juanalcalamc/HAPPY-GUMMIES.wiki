@@ -1,0 +1,1 @@
+obtener el dinero para financiar la vida diaria de nuestros vivir 
