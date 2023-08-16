@@ -1,4 +1,4 @@
-Rewquerimientos funcionales
+Requerimientos funcionales
 RF01
 RFO2
 
