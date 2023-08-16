@@ -1,3 +1,7 @@
+Rewquerimientos funcionales
+RF01
+RFO2
+
 1. Recursos financieros.
 
 1. Infraestructura y equipos.
