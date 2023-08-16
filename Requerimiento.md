@@ -1,6 +1,6 @@
 Requerimientos funcionales
-RF01
-RFO2
+RF01 
+RFO
 
 1. Recursos financieros.
 
