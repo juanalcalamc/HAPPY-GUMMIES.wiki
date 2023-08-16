@@ -1,22 +1,22 @@
 Requerimientos funcionales
-RF01 
-RFO
 
-1. Recursos financieros.
+RF01 Permitir registrar un usuario
 
-1. Infraestructura y equipos.
+RFO2 Plan de marketing.
 
-1. Materias primas de calidad.
+RF03 Investigación de mercado.
 
-1. Personal capacitado.
+RF04 Control de calidad.
 
-1. Licencias y permisos.
+Requerimientos NO funcionales
 
-1. Plan de marketing.
+RNF01 Packaging atractivo.
 
-1. Investigación de mercado.
+RNF02 Logo interactivo.
 
-1. Packaging atractivo.
+RNF03 Menú interactivo.
 
-1. Control de calidad.
+
+
+
 
