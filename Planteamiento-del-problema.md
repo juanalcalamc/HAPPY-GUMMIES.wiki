@@ -1,1 +1,1 @@
-c
+Crear y diseñar una empresa diseñada para poder industrializar las gomitas caseras y con poco cantidad de químicos  
