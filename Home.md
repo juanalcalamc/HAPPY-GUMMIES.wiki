@@ -5,8 +5,8 @@ Juan Alcalá Martínez: Diseñador y gerente
 
 Isaura Pérez Herazo: Diseño y ideas
 
-Jhorlandis Hoyos Blancos: Capital y 
+Jhorlandis Hoyos Blancos: Capital y productoras  
 
-Maria Fernanda Puerta Cuadros: Capital y  
+Maria Fernanda Puerta Cuadros: Capital y productoras
 
 Samuel Guillot: Capital y vendedor 
