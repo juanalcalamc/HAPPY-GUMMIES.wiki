@@ -3,4 +3,4 @@
 
 
 Mi experiencia con el proyecto fue algo retador y realmente nuevo para mi; tener las responsabilidades del proyecto, manejar situaciones, coordinarnos como equipo, tener en cuenta cada detalle y evitar algún tipo de error o desanimo para el grupo y nuestro producto.
-La coordinación como grupo no fue difícil, cada quien tomo su cargo y responsabilidad cumpliendo la meta y ayudando como participantes; los encuentros como grupo fueron complicados por disponibilidad de tiempo, sin embargo, pudimos hacer las debidas pruebas y 
+La coordinación como grupo no fue difícil, cada quien tomo su cargo y responsabilidad cumpliendo la meta y ayudando como participantes; los encuentros como grupo fueron complicados por disponibilidad de tiempo, sin embargo, pudimos hacer las debidas pruebas y resultados; esperábamos mejor resultado sin embargo pudimos completar con la meta final y disfrutar de este largo proceso. 
